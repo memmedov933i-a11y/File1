@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b0f1e">
+  <title>İlan — Mini Oyunlar</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="snake-page">
+  <header class="site-header">
+    <a class="logo" href="index.html">🎮 Mini Oyunlar</a>
+    <a class="back-link" href="index.html">← Ana səhifə</a>
+  </header>
+
+  <main>
+    <div class="game-wrap">
+      <h1 class="game-title">🐍 İlan</h1>
+
+      <div class="scoreboard">
+        <div class="score-box">
+          <span class="label">Xal</span>
+          <span class="value" id="score">0</span>
+        </div>
+        <div class="score-box draw">
+          <span class="label">Rekord</span>
+          <span class="value" id="best">0</span>
+        </div>
+        <button class="btn small" id="restart" type="button">🔄 Yenidən başla</button>
+      </div>
+
+      <div class="snake-area">
+        <canvas id="snake-canvas" width="400" height="400" aria-label="İlan oyun sahəsi"></canvas>
+        <div class="overlay" id="overlay">
+          <h2 id="overlay-title">Hazırsan?</h2>
+          <p id="overlay-text">Ekranı sürüşdür, düymələrə və ya ox düymələrinə bas.</p>
+          <button class="btn" id="start" type="button">▶ Başla</button>
+        </div>
+      </div>
+
+      <div class="dpad" aria-label="İdarəetmə düymələri">
+        <button class="up" type="button" data-dir="up" aria-label="Yuxarı">▲</button>
+        <button class="left" type="button" data-dir="left" aria-label="Sola">◀</button>
+        <button class="pause" type="button" id="pause" aria-label="Fasilə">⏸</button>
+        <button class="right" type="button" data-dir="right" aria-label="Sağa">▶</button>
+        <button class="down" type="button" data-dir="down" aria-label="Aşağı">▼</button>
+      </div>
+
+      <p class="hint">Telefonda oyun sahəsində barmağını istədiyin istiqamətə sürüşdür. Kompüterdə ox düymələri (və ya W A S D), fasilə üçün “Boşluq”.</p>
+    </div>
+  </main>
+
+  <footer class="site-footer">© Mini Oyunlar</footer>
+
+  <script src="js/snake.js"></script>
+</body>
+</html>

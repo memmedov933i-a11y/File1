@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b0f1e">
+  <title>Yaddaş kartları — Mini Oyunlar</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html">🎮 Mini Oyunlar</a>
+    <a class="back-link" href="index.html">← Ana səhifə</a>
+  </header>
+
+  <main>
+    <div class="game-wrap">
+      <h1 class="game-title">🧠 Yaddaş kartları</h1>
+
+      <div class="scoreboard">
+        <div class="score-box">
+          <span class="label">Xal</span>
+          <span class="value" id="score">0</span>
+        </div>
+        <div class="score-box o">
+          <span class="label">Gediş</span>
+          <span class="value" id="moves">0</span>
+        </div>
+        <div class="score-box x">
+          <span class="label">Vaxt</span>
+          <span class="value" id="time">0:00</span>
+        </div>
+        <div class="score-box draw">
+          <span class="label">Rekord</span>
+          <span class="value" id="best">—</span>
+        </div>
+      </div>
+
+      <div class="status" id="status" aria-live="polite">Kartları çevir və cütləri tap!</div>
+
+      <div class="memory-board" id="board"></div>
+
+      <div class="controls">
+        <button class="btn" id="restart" type="button">🔄 Yenidən başla</button>
+      </div>
+
+      <p class="hint">Hər tapılan cüt üçün xal qazanırsan. Ardıcıl tapdıqda bonus xal verilir, səhv cəhdlər isə xal azaldır.</p>
+    </div>
+  </main>
+
+  <footer class="site-footer">© Mini Oyunlar</footer>
+
+  <script src="js/memory.js"></script>
+</body>
+</html>

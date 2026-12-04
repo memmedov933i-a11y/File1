@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b0f1e">
+  <title>X-O — Mini Oyunlar</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html">🎮 Mini Oyunlar</a>
+    <a class="back-link" href="index.html">← Ana səhifə</a>
+  </header>
+
+  <main>
+    <div class="game-wrap">
+      <h1 class="game-title">❌ X-O ⭕</h1>
+
+      <div class="controls" role="group" aria-label="Oyun rejimi">
+        <button class="btn secondary active" id="mode-pvp" type="button">👥 2 oyunçu</button>
+        <button class="btn secondary" id="mode-cpu" type="button">🤖 Kompüterə qarşı</button>
+      </div>
+
+      <div class="scoreboard">
+        <div class="score-box x">
+          <span class="label" id="label-x">X</span>
+          <span class="value" id="score-x">0</span>
+        </div>
+        <div class="score-box draw">
+          <span class="label">Heç-heçə</span>
+          <span class="value" id="score-draw">0</span>
+        </div>
+        <div class="score-box o">
+          <span class="label" id="label-o">O</span>
+          <span class="value" id="score-o">0</span>
+        </div>
+      </div>
+
+      <div class="status" id="status" aria-live="polite">Növbə: X</div>
+
+      <div class="ttt-board" id="board"></div>
+
+      <div class="controls">
+        <button class="btn" id="restart" type="button">🔄 Yenidən başla</button>
+        <button class="btn secondary" id="reset-score" type="button">Xalları sıfırla</button>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">© Mini Oyunlar</footer>
+
+  <script src="js/tictactoe.js"></script>
+</body>
+</html>
